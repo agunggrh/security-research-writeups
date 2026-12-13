@@ -28,7 +28,7 @@ This repository documents real-world vulnerability patterns discovered during re
 | # | Case Study | Vulnerability Class | OWASP Category | Status |
 | :-: | :--- | :--- | :--- | :--- |
 | 01 | [IDOR on User Profile API Endpoint](./web-security/idor-user-profile-api.md) | `IDOR` / `BOLA` | API1:2023 Broken Object Level Authorization | Duplicate (Valid Issue) |
-| 02 | *Cross-Site Scripting (XSS) — Coming Soon* | `XSS` | A03:2021 Injection | In Progress |
+| 02 | [Stored XSS via SVG File Upload](./web-security/stored-xss-svg-upload.md) | `Stored XSS` | A03:2021 Injection | Duplicate (Valid Issue) |
 
 ---
 
