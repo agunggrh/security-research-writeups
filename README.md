@@ -17,7 +17,7 @@
 
 This repository documents real-world vulnerability patterns discovered during responsible security testing, alongside structured technical breakdowns covering **exploitation methodology**, **backend root cause**, and **defensive remediation**.
 
-> ** Responsible Disclosure Notice:**  
+> **Responsible Disclosure Notice:**  
 > All case studies published here have been strictly **sanitized and redacted** (target names, domains, internal API paths, and identifiers removed) in compliance with responsible disclosure policies and program guidelines.
 
 ---
